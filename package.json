@@ -5,13 +5,13 @@
   "dependencies": {
     "dotenv": "^8.0.0",
     "helmet": "^3.18.0",
-    "mocha": "^6.1.4",
+    "mocha": "^11.7.5",
     "morgan": "^1.9.1",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
     "react-router": "^5.0.1",
     "react-router-dom": "^5.0.1",
-    "react-scripts": "3.0.1",
+    "react-scripts": "5.0.1",
     "supertest": "^4.0.2"
   },
   "scripts": {
